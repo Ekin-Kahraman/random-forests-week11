@@ -24,7 +24,10 @@ install.packages(c("tidyverse", "tidymodels", "ranger", "vip",
 
 source("scripts/01_explore.R")
 source("scripts/02_model.R")
+source("scripts/03_validate_outputs.R")
 ```
+
+GitHub Actions rebuilds the analysis and validates the generated outputs on every push.
 
 ## Results
 
